@@ -1,0 +1,285 @@
+/* ========================= VARIABLES ========================= */
+:root {
+    --bg: #ffffff;
+    /* fondo principal */
+    --section-bg: #f7f7f7;
+    /* fondo de secciones */
+    --text: #1f2937;
+    /* texto principal */
+    --subtitle: #555555;
+    /* texto secundario */
+    --card: #ffffff;
+    /* color de cards */
+    --skill-card: linear-gradient(135deg, #f0f4f8, #e0e7ff);
+    /* gradiente para skill cards */
+    --accent: #d98200;
+    --accent-hover: #ffb84d;
+    --title: #4f2e04;
+    --radius: 12px;
+    --shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.15);
+    --transition: 0.3s ease;
+}
+
+/* ========================= APP CONTAINER ========================= */
+.app-container {
+    background-color: var(--bg);
+    color: var(--text);
+    max-width: 1290px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+}
+
+.header-container h1 {
+    font-size: 52px;
+}
+
+.header-container h2 {
+    font-size: 28px;
+}
+
+.header-name-position {
+    padding-right: 40px;
+}
+
+.header-btn {
+    display: flex;
+    padding-left: 40px;
+    gap: 20px;
+}
+
+
+/* ========================= SECCIONES ========================= */
+section {
+    width: 100%;
+    background-color: var(--section-bg);
+    padding: 3rem 2rem;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    margin: 2rem 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ========================= SECCIONES UNIFICADAS ========================= */
+.nav,
+.contact-info {
+    width: 100%;
+    max-width: 100%;
+    background-color: var(--section-bg);
+    padding: 2.5rem 2rem;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    margin: 2rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+/* ========================= NAV ========================= */
+.nav {
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    width: 100%;
+    /* ahora ocupa todo el ancho como las demás secciones */
+}
+
+.nav button,
+.view-all-btn {
+    background-color: var(--card);
+    border: 2px solid var(--accent);
+    color: var(--text);
+    padding: 0.5rem 1.2rem;
+    border-radius: 999px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+.nav button:hover,
+.nav button.active {
+    background-color: var(--accent);
+    color: #fff;
+}
+
+/* ========================= CONTACT INFO ========================= */
+.contact-info {
+    gap: 1rem;
+    text-align: center;
+    width: 100%;
+    /* aseguramos ancho completo */
+}
+
+.contact-info img {
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+    margin-right: 0.5rem;
+}
+
+/* ========================= TITULOS ========================= */
+.skills-title,
+.languages h2,
+.education h1,
+.experience-section h2 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--title);
+    letter-spacing: 0.05em;
+}
+
+/* ========================= SKILLS ========================= */
+.skills-category {
+    margin-bottom: 2rem;
+}
+
+.skills-category h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--text);
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 0.5rem;
+}
+
+.skills-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.skill-card {
+    flex: 1 1 140px;
+    max-width: 160px;
+    background: var(--skill-card);
+    border-radius: var(--radius);
+    padding: 1.5rem 1rem;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    background: linear-gradient(135deg, #e0e7ff, #cfe0fc);
+}
+
+.skill-card img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 0.5rem;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.skill-card p {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text);
+    margin: 0;
+}
+
+/* ========================= SOFT SKILLS ========================= */
+.soft-skills {
+    margin-top: 2.5rem;
+    width: 100%;
+    text-align: center; /* centra las soft skills */
+}
+
+.soft-skills-list {
+    list-style: none;        /* quita los puntos */
+    padding: 0;
+    margin: 0;
+    display: flex;           /* pone los elementos en línea */
+    flex-wrap: wrap;         /* que pasen a la siguiente línea si no caben */
+    gap: 1rem;               /* espacio entre cada soft skill */
+    justify-content: center; /* centra horizontalmente */
+}
+
+.soft-skills-list li {
+    background: var(--skill-card);
+    padding: 0.5rem 1rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    font-weight: 500;
+    font-size: 1rem;
+    color: var(--text);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.soft-skills-list li:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    background: linear-gradient(135deg, #e0e7ff, #cfe0fc);
+}
+
+/* ========================= LANGUAGES ========================= */
+.languages ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    justify-items: center;
+}
+
+.languages li {
+    background-color: var(--card);
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.languages li:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* ========================= DARK MODE ========================= */
+.dark {
+    --bg: #1b1b1b;
+    --section-bg: #272727;
+    --text: #f3f4f6;
+    --subtitle: #c7c7c7;
+    --card: #2a2a2a;
+    --skill-card: linear-gradient(135deg, #3a3f50, #2f3545);
+    --accent: #d98200;
+    --accent-hover: #ffb84d;
+    --title: #ffffff;
+    --shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+    --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.6);
+}
