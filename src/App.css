@@ -73,10 +73,8 @@ section {
 /* ========================= SECCIONES UNIFICADAS ========================= */
 .nav,
 .contact-info {
-    width: 100%;
-    max-width: 100%;
     background-color: var(--section-bg);
-    padding: 2.5rem 2rem;
+    padding: 6px;
     border-radius: 16px;
     box-shadow: var(--shadow);
     margin: 2rem 0;
@@ -132,8 +130,8 @@ section {
 }
 
 .contact-info img {
-    width: 30px;
-    height: 30px;
+    width: 20px;
+    height: 20px;
     vertical-align: middle;
     margin-right: 0.5rem;
 }
@@ -208,17 +206,23 @@ section {
 .soft-skills {
     margin-top: 2.5rem;
     width: 100%;
-    text-align: center; /* centra las soft skills */
+    text-align: center;
+    /* centra las soft skills */
 }
 
 .soft-skills-list {
-    list-style: none;        /* quita los puntos */
+    list-style: none;
+    /* quita los puntos */
     padding: 0;
     margin: 0;
-    display: flex;           /* pone los elementos en línea */
-    flex-wrap: wrap;         /* que pasen a la siguiente línea si no caben */
-    gap: 1rem;               /* espacio entre cada soft skill */
-    justify-content: center; /* centra horizontalmente */
+    display: flex;
+    /* pone los elementos en línea */
+    flex-wrap: wrap;
+    /* que pasen a la siguiente línea si no caben */
+    gap: 1rem;
+    /* espacio entre cada soft skill */
+    justify-content: center;
+    /* centra horizontalmente */
 }
 
 .soft-skills-list li {
@@ -282,4 +286,22 @@ section {
     --title: #ffffff;
     --shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
     --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.6);
+}
+
+.education-item {
+    margin-bottom: 30px;
+}
+
+.education-meta {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.education-meta span {
+    font-style: italic;
 }

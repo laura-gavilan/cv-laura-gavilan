@@ -9,7 +9,7 @@ export const ExperienceSection = ({ experiences = [] }) => {
                     <h3>{job.title}</h3>
                     <p>{job.period}</p>
                     <p><strong>Empresa:</strong> {job.company}</p>
-                    <p><strong>Organización:</strong> {job.organization}</p>
+                    <p><strong>Responsabilidades:</strong></p>
                     <ul>
                         {job.responsabilities.map((task, i) => (
                             <li key={i}>{task}</li>

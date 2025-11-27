@@ -1,18 +1,15 @@
-import { personalInfo } from './../data/cvData';
+import { personalInfo } from "../data/cvData";
+import { ContactInfo } from "../components/ContactInfo/ContactInfo";
 
 export const ContactPage = () => {
     return (
-        <div>
-            <div className='contact-info-page'>
-                <p>Email: {personalInfo.email}</p>
-                <p>Teléfono: {personalInfo.phone}</p>
-                <p>Ubicación: {personalInfo.location}</p>
-            </div>
-
-            <div className='summary'>
-                <p>{personalInfo.summary}</p>
-            </div>
-
+        <div className="contact-page">
+            <ContactInfo
+                email={personalInfo.email}
+                phone={personalInfo.phone}
+                location={personalInfo.location}
+                summary={personalInfo.summary}
+            />
         </div>
     );
 };

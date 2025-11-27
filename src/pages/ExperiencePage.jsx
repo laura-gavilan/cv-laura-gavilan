@@ -3,10 +3,9 @@ import { ExperienceSection } from "../components/ExperienceSection/ExperienceSec
 export const ExperiencePage = () => {
     const experienceData = [
         {
-            title: "Desarrolladora Frontend",
-            period: "2024 - actualmente",
-            company: "Programación informática",
-            organization: "Rocket418",
+            title: "Frontend Developer",
+            period: "Mayo 2024 - actualmente",
+            company: "Rocket418",
             responsabilities: [
                 "Tecnologías: React, Typescript, HTML, CSS, JavaScript",
                 "Scrum y Agile",
@@ -18,8 +17,7 @@ export const ExperiencePage = () => {
         {
             title: "Terapeuta Ocupacional",
             period: "2015 - 2024",
-            company: "Recursos sociosanitarios (salud mental y mayores)",
-            organization: "Fundación Pilares, Grupo 5, Cruz Roja, Adespro, Stima, Fundación Sageco",
+            company: "Fundación Pilares, Grupo 5, Cruz Roja, Adespro, Stima, Fundación Sageco. Recursos sociosanitarios (salud mental y mayores)",
             responsabilities: [
                 "Liderazgo y coordinación de equipos multidisciplinares",
                 "Desarrollo de planes de intervención personalizados mediante el modelo de Atención integral y Centrada en la Persona (AICP)",
